@@ -25,4 +25,6 @@ Es una subespecie domesticada por la convivencia con el ser humano.
 
 * Los gatos son increibles animales de compañia, adopta y no compres
 
-Si quieres saber sobre tipos de gato, ves al enlace siguiente;
+***Si quieres saber sobre tipos de gato, ves al enlace siguiente;***
+
+[RAZAS DE GATO](https://github.com/Ashiaazg/Github_AriadnaZamora_2C/wiki/RAZAS-DE-GATO)
